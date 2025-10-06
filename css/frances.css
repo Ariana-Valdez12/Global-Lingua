@@ -1,0 +1,87 @@
+body{
+    background-color: rgb(49, 149, 231);
+}
+header{
+     background-image: url('../img/france.jpg');
+     color: white;
+     text-align: center;
+     padding: 20px;
+     font-family: "Merriweather Sans", sans-serif;
+     font-size: 22px;
+     height: 300px;
+}
+
+header h1{
+    color: rgb(255, 255, 255);
+ }
+
+nav ul{
+list-style: none;
+padding: 0;
+}
+          
+nav ul li{
+display: inline;
+padding: 0 5px;
+}
+
+nav ul li a{
+text-decoration: none;
+font-weight: bold;
+font-family: Arial, sans-serif;
+font-size: 15px;
+color:rgb(184, 53, 53);
+}
+
+
+#menu2 ul{
+    margin-top: 0;
+    padding-bottom: 20px;
+    padding: 10px;
+    background-color: rgb(153, 57, 18);
+    text-align: center;
+}
+
+#menu2 ul li {
+    margin-right: 10px;
+    
+}
+
+#menu2 ul li a{
+    color: rgb(255, 255, 255);
+    
+}
+
+#menu2 ul li a:hover{
+color: rgb(60, 118, 151);
+}
+.seccioncurso{
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: rgb(162, 211, 253);
+   font-family: Arial, sans-serif;
+}
+
+.secciontabla{
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: rgb(246, 251, 255);
+    font-family: Arial, sans-serif;
+}
+
+#tablas thead{
+ background-color: rgb(145, 145, 235);
+}
+
+#tablas tbody tr td {
+ background-color: rgb(192, 192, 245);
+}
+ #contenido{
+   margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: rgb(230, 145, 112);
+   font-family: Arial, sans-serif;   
+}

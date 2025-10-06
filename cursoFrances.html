@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>frances</title>
+    <link rel="stylesheet" href="css/cursosestilos.css">
+    <link rel="stylesheet" href="css/frances.css">
+</head>
+<body>
+    <header>
+            <h1>CURSO DE FRANCES</h1>
+            <nav id="menu1">
+                <ul>  <!--li*3>a -->
+                    <li><a href="#bienvenido">sobre el curso</a> </li>
+                    <li><a href="#ofrecemos">horarios</a> </li>
+                    
+                </ul>
+            </nav>
+    </header>
+    <div>
+            <nav id="menu2">
+                <ul> 
+                    <li><a href="cursoIngles.html">curso de Ingles</a> </li>
+                    <li><a href="cursoAleman.html">curso de Aleman</a></li>
+                    <li><a href="index.html">inicio</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+   <section class="seccioncurso">
+            <h2 id="curso">Curso de Francés — Descubre la lengua de la cultura y la diplomacia</h2>
+           
+            <a>
+            El curso de francés en Global Lingua te invita a sumergirte en una lengua rica y elegante, hablada en numerosos países y contextos culturales 
+            alrededor del mundo. Aprender francés no solo te permite comunicarte, sino también comprender la historia, la literatura y las tradiciones que 
+            hacen única a la cultura francófona. Nuestro programa combina enseñanza estructurada con actividades prácticas y comunicativas, 
+            fomentando la confianza en la expresión oral y escrita y preparando a los estudiantes para desenvolverse con soltura en situaciones reales.    
+            </a>
+            </section>
+            <section class="secciontabla">
+<div id="tablas">
+            <table border="2">
+                 <caption>Horarios virtual</caption>
+                <thead>
+                   <tr>
+                   <td>lunes y miercoles</td>
+                   <td>martes y jueves</td>
+                   <td>sabado y domingo</td>
+                   </tr>
+                </thead>
+
+                <tbody>
+                   <tr>
+                     <td>16:00 - 18:30</td>
+                     <td>09:00 - 11:00</td>
+                     <td>10:00 - 13:00</td>
+                   </tr>
+                </tbody>
+             </table>
+             <br> 
+             <caption>Horarios presenciales</caption>
+             <table border="2">
+                <thead>
+                   <tr>
+                   <td>lunes, miercoles</td>
+                   <td>viernes</td>
+                   <td>sabado</td>
+                   </tr>
+                </thead>
+                <tbody>
+                   <tr>
+                     <td>17:00 - 18:30</td>
+                     <td>11:00 - 14:00</td>
+                     <td>10:00 - 13:00</td>
+                   </tr>
+                </tbody>
+             </table>
+             <br>
+             <caption>modalidad intensiva</caption>  
+             <table border="2">     
+                <thead>
+                   <tr>
+                   <td>lunes a viernes</td>
+                   </tr>
+                </thead>
+                <tbody>
+                   <tr>
+                     <td>14:00 - 16:00</td>
+                   </tr>
+                </tbody>
+            </table>
+ </div>           
+            <br>
+     </section>
+
+     <article id="contenido">
+            <h1>Formulario de registro</h1>
+            <form action="" method="POST"> <!-- GET vs POST-->
+                <fieldset>
+                    <legend>Datos Personales</legend>   
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" name="nombre" placeholder="Ingresa tu nombre" required>
+                    <br>
+                    <label for="edad">Edad:</label>    
+                    <input type="number" name="edad" placeholder="Ingresa tu edad" min="0" max="130">
+                    <br>
+                    <label for="fecha">Fecha de nacimiento:</label>    
+                    <input type="date" name="fecha">
+                     <br>
+                    <label for="contra">Contraseña:</label>    
+                    <input type="password" name="contra">
+                     <br>
+                    <label for="foto">Fotografía:</label>    
+                    <input type="file" name="foto">
+                     <br>
+                    <label for="gen">Género:</label>    
+                    <input type="radio" name="gen"> Femenino
+                    <input type="radio" name="gen"> Masculino
+                    <input type="radio" name="gen"> Otro
+                    <br>
+                     <label for="eCivil">Estado Civil:</label>  
+                    <select name="eCivil" id="eCivil">
+                        <option value="1"selecte>Soltero</option>
+                        <option value="2">Casado</option>
+                        <option value="3">Divorciado</option>
+                        <option value="4">Unión Libre</option>
+                        <option value="5" >Viudo</option> 
+                    </select>
+
+                </fieldset>
+                <input type="submit" value="Enviar">
+
+            </form>
+        </article>
+</body>
+</html>

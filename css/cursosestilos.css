@@ -1,0 +1,54 @@
+header{
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100v;
+}
+
+#menu1 ul li a{
+background-color: antiquewhite;
+border-radius: 15px;
+padding: 8px;
+}
+#menu1 ul li a:hover{
+color: rgb(211, 87, 87);
+}
+
+.seccioncurso{
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: rgb(120, 141, 160);
+   font-family: Arial, sans-serif;
+}
+.seccioncurso h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.seccioncurso a{
+
+font-family: Arial, sans-serif;
+font-size: 15px;
+color:rgb(32, 4, 4);
+}
+
+.secciontabla{
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: rgb(120, 141, 160);
+    font-family: Arial, sans-serif;
+}
+
+article h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+ #contenido{
+   margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+   font-family: Arial, sans-serif;   
+}
+

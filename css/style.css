@@ -1,0 +1,154 @@
+body{
+    background-color: rgb(236, 207, 207);
+    margin: 0;
+    padding: 0;
+    letter-spacing: 1px;
+}
+header{
+     background-image: url('../img/buho.jpg');
+     color: white;
+     text-align: center;
+     padding: 10px;
+     font-family: "Merriweather Sans", sans-serif;
+     font-size: 22px;
+     height: 300px;
+}
+
+header h1{
+    color: rgb(0, 0, 0);
+ }
+
+nav ul{
+list-style: none;
+padding: 0;
+}
+          
+nav ul li{
+display: inline;
+padding: 0 5px;
+}
+
+nav ul li a{
+text-decoration: none;
+font-weight: bold;
+font-family: Arial, sans-serif;
+font-size: 15px;
+color:rgb(32, 4, 4);
+}
+
+#menu1 ul li a{
+background-color: antiquewhite;
+border-radius: 15px;
+padding: 8px;
+}
+#menu1 ul li a:hover{
+color: rgb(211, 87, 87);
+}
+
+#menu2 ul{
+    margin-top: 0;
+    padding-bottom: 20px;
+    padding: 10px;
+    background-color: rgb(102, 42, 42);
+    text-align: center;
+}
+
+#menu2 ul li {
+    margin-right: 10px;
+    
+}
+
+#menu2 ul li a{
+    color: rgb(255, 255, 255);
+    
+}
+
+#menu2 ul li a:hover{
+color: rgb(241, 152, 160);
+}
+
+.seccion1{
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background-color: antiquewhite;
+   font-family: Arial, sans-serif;
+}
+.seccion1 h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.seccion1 a{
+
+font-family: Arial, sans-serif;
+font-size: 15px;
+color:rgb(32, 4, 4);
+}
+.contenedor{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    
+}
+#idiomas{
+    flex: 3;
+    background-color: white;
+    padding: 10PX;
+    border-radius: 8PX;
+    box-shadow: 0 0 5PX rgba(0, 0, 0, 0.1);
+}
+img{
+    width: 180px;
+    height: auto;
+    align-content: center;
+    padding-left: 50px;
+}
+article img{
+    width: 200px;
+    padding-bottom: 40px
+}
+.idiomas-grid{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.productos-grid article{
+   background-color: #f7faeb;
+   border: 1px solid #ddd;
+   border-radius: 8px;
+   width: 250px;
+   text-align: center;
+   box-shadow: 0 0 5PX rgba(0, 0, 0, 0.1); 
+}
+#descuentos{
+    background-color: white;
+    padding: 10PX;
+    border-radius: 8PX;
+}
+
+
+
+footer{
+ background-color: #3b1717;
+padding-top: 50px;
+ text-align: center;
+ color: white;
+ padding: 15px;
+ height: 150px;
+}
+.fab{
+   color: white;
+   font-size: 1.6em;
+ }
+ .fab:hover{
+  color: #f77bcd;
+}
+#fa{
+   color: magenta;
+}
+.fab{
+ margin: 0 10px;
+ }
+        
